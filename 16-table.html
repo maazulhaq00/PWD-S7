@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* table,
+        td,
+        th {
+            border-width: 3px;
+            border-style: groove;
+            border-color: brown; 
+            
+            border: 3px groove brown;
+            border-collapse: collapse;
+        } */
+
+        td, th {
+            border: 1px solid black;
+            border-radius: 10px;
+
+            /* background-color: rgb(248, 248, 180); */
+
+            text-align: center;
+            width: 200px;
+            height: 40px;
+        }
+
+        
+    </style>
+
+
+</head>
+
+<body>
+    <h2>My Students</h2>
+    <table>
+        <caption>Table of my students</caption>
+
+        <colgroup>
+            <col style="background-color: yellow;">
+            <col span="2" style="background-color: palevioletred;">
+            <col style="background-color: rgb(141, 141, 255);" >
+        </colgroup>
+
+        <tr>
+            <th >Name</th>
+            <th>Contact</th>
+            <th>Course</th>
+            <th>Grade</th>
+        </tr>
+        <tr>
+            <td>Ahmed</td>
+            <td>0321-1234567</td>
+            <td>Web Designing</td>
+            <td>Credit</td>
+        </tr>
+        <tr>
+            <td>Abeera</td>
+            <td>0321-1234568</td>
+            <td>Bootstrap</td>
+            <td>Distinction</td>
+        </tr>
+        <tr>
+            <td>Yousuf</td>
+            <td>0321-1234569</td>
+            <td>Python</td>
+            <td>Pass</td>
+        </tr>
+    </table>
+</body>
+
+</html>
