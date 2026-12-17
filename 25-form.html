@@ -14,10 +14,11 @@
             <legend>Personal Info</legend>
 
             <label for="firstname">Enter First Name</label>
-            <input type="text" name="firstname" id="firstname"> <br> <br>
+            <input type="text" name="firstname" id="firstname" 
+            minlength="2" maxlength="15" required placeholder="Muhammad Ali"> <br> <br>
 
             <label>Enter Last name
-                <input type="text" name="lastname">
+                <input type="text" name="lastname" disabled>
             </label> <br> <br>
 
             <p>Gender</p>
@@ -26,7 +27,7 @@
         </fieldset>
 
         <p>Hobbies</p>
-        <label><input type="checkbox" name="hobby1" value="coding">Coding</label><br>
+        <label><input type="checkbox" name="hobby1" value="coding" checked>Coding</label><br>
         <label><input type="checkbox" name="hobby2" value="painting">Painting</label><br>
         <label><input type="checkbox" name="hobby3" value="reading">Reading</label><br>
 
@@ -44,7 +45,7 @@
 
         <label>
             Enter your message <br>
-            <textarea name="message" rows="5" cols="50">HELLO</textarea>
+            <textarea name="message" rows="5" cols="50" readonly>HELLO</textarea>
         </label><br>
 
         <!-- <button>Save</button> -->
